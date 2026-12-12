@@ -2,6 +2,10 @@
 
 Interpreter for a subset of Scheme, written in Python.
 
+<p align="center"><img src="assets/session.webp" alt="A terminal session in the Scheme interpreter defining factorial, mapping it over a list, and calling a function made by compose" width="700"></p>
+
+A session in the interpreter: a recursive factorial, `map` over a list, and a function built with `compose`.
+
 ## Problem
 
 Understand how a programming language is parsed, represented, evaluated, and extended by building an interpreter for one. Built as a course project for Structure and Interpretation of Computer Programs at UC Berkeley.
